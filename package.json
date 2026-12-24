@@ -1,0 +1,7 @@
+{
+  "name": "gapt-protocol",
+  "version": "0.14.0",
+  "private": true,
+  "description": "GAPT Protocol public page. The engine is not in this repository.",
+  "license": "SEE LICENSE IN LICENSE"
+}
