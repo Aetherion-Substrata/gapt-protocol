@@ -1,4 +1,4 @@
-GAPT Protocol - Aetherion Fair Use Licence, v2.0
+GAPT Protocol - Aetherion Fair Use Licence, v2.1
 Copyright (c) 2026 Aetherion Substrata Ltd (England and Wales, company no. 17305681)
 and Kizldn. All rights reserved.
 
@@ -9,7 +9,8 @@ not open source. Plain English is used on purpose; these terms govern.
 ------------------------------------------------------------------------
 THE SHORT VERSION
 ------------------------------------------------------------------------
-Individuals use it free. Companies pay. That is the whole idea.
+Individuals use it free. Companies pay. No AI training. That is the whole
+idea.
 
 ------------------------------------------------------------------------
 1. FREE USE - who may use the Software at no charge
@@ -64,6 +65,41 @@ Terms and prices are in COMMERCIAL.md next to this file.
       others, under any name.
 
 ------------------------------------------------------------------------
+3A. NO AI TRAINING
+------------------------------------------------------------------------
+Nobody may train AI on the Software. This licence gives no permission for
+it, to anyone, for any reason. This section comes before everything else in
+this licence, including free use.
+
+"AI training" means using any part of the Software to train, fine-tune,
+distil, test or improve an AI model, or to build a dataset for one. "Any
+part" means the source code, builds, documentation, anything the Software
+produces, and our websites, documents and pictures about it.
+
+It covers every AI company and everyone collecting data for one, including
+Anthropic (Claude), OpenAI, Google, Meta, Microsoft, Amazon, xAI, Mistral
+and DeepSeek.
+
+AI training on the Software needs its own written licence from us, signed
+before the training starts. The price of that licence is 100 million US
+dollars, which is what we value it at. Any company that trains AI on the
+Software, or has it done for them, takes that licence at that price and owes
+it from the day the training starts. If you are an individual, that price
+does not apply to you, but the training is still not allowed.
+
+This section applies everywhere in the world. We can bring a claim about AI
+training in the courts of any country we choose, whatever the rest of this
+licence says about courts.
+
+We also keep every other right the law gives us. That includes having the
+training stopped, and having the data and any model built from it deleted.
+
+You may use an AI assistant to help you install, run or work on the
+Software, as long as what it sees is not used for AI training.
+
+None of this takes away a right that the law says no agreement can remove.
+
+------------------------------------------------------------------------
 4. PATENTS AND OWNERSHIP
 ------------------------------------------------------------------------
 Aetherion Substrata Ltd and Kizldn hold the copyright. Patent applications
@@ -105,6 +141,7 @@ liability that cannot be limited under English law.
 This licence is governed by the law of England and Wales. If part of it is
 found unenforceable, the rest still stands. Earlier versions of the Software
 released under other terms keep those terms for those versions only; this
-licence applies to version 0.12.0 and later.
+licence applies to version 0.12.0 and later. Copies you received under v2.0
+keep v2.0, under which commercial use already needs a paid licence.
 
 Questions, licences, anything else: hello@aetherionsubstrata.xyz

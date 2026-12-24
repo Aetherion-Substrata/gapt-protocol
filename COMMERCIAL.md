@@ -49,21 +49,16 @@ product, full source, and updates for the term.
 With any tier, or on their own:
 
 - integration help — getting GAPT into an existing system
-- custom bridge classes and edge semantics for your threat model
-- adversarial review of your edge topology
+- custom work for your setup
+- a security review of how you have it set up
 - priority fixes
 
 ---
 
-## Why GAPT
+## AI training
 
-GAPT persists every transmission attempt with an HMAC signature: what was
-tried, by which caller signature, whether it passed, why it failed, and how
-the trust tier moved. That log is tamper-evident by construction.
-
-If you need to show that an access control actually held — to an auditor, a
-customer, or after an incident — that trail is the reason to use this rather
-than a permission check that leaves nothing behind.
+No tier includes it. Nobody may train AI on GAPT without a separate signed
+licence, priced at 100 million US dollars. See the [licence](LICENSE).
 
 ---
 
